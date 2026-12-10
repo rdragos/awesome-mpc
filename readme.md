@@ -49,6 +49,7 @@ Please feel free to do a pull request with any MPC software or resource you know
 ## Misc
 
 - [ePrint papers](https://guutboy.github.io) - Frequently updated list of secure computation papers appearing on IACR eprint.
+- [I ❤ PETs (MPC Analytics Pipeline)](https://i-love-pets.github.io/pet-architectures/mpc-analytics-pipeline/) - Worked MPC analytics design covering collusion assumptions, output leakage, and release checks.
 - [MPC deployments](https://mpc.cs.berkeley.edu) - A hub for real-world MPC deployments maintained by UC
 Berkeley EECS Security Group.
 
